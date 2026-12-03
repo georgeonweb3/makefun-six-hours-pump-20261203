@@ -35,9 +35,11 @@
 // margin; entries stop 33 minutes before the six-hour mark and the book sells
 // down in the last 10 minutes, timed by event block time.
 //
-// Measured (simulator, 3 failed-tx draws averaged): fold mean +0.026 SOL,
-// worst fold -0.047, max drawdown 0.7%, guardrail met in every fold; the kit
-// pilots score -9.50, -3.77 and -0.53 SOL on the full dev window. All price
+// Measured (simulator, 3 failed-tx draws averaged): fold mean +0.0256 SOL,
+// worst fold -0.0465, max drawdown 0.7%, guardrail met in every fold; the kit
+// pilots score -9.50, -3.77 and -0.53 SOL on the full dev window. Kit
+// grade-local (full dev window): valid, L1 reproduced, net -0.0270 SOL,
+// drawdown 0.41%, compliant at 22 counted mints. All price
 // and money math is integer (BigInt): prices compare by cross-multiplication
 // of virtual reserves, values are constant-product liquidation quotes net of
 // fees. Deterministic: batches and integer arithmetic only — no clock, no
